@@ -1,0 +1,32 @@
+:root {
+  --cor-primaria: #6d28d9;      /* Roxo principal */
+  --cor-primaria-hover: #5b21b6;
+  --cor-fundo: #f8fafc;
+  --cor-texto: #1e293b;
+  --cor-texto-suave: #475569;
+  --cor-branco: #ffffff;
+  --borda: #e2e8f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}

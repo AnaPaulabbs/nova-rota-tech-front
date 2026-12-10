@@ -1,0 +1,42 @@
+.comunidade {
+  background-color: var(--cor-branco);
+  border-top: 1px solid var(--borda);
+  border-bottom: 1px solid var(--borda);
+  padding: 4rem 1.5rem;
+}
+
+.comunidade-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+.comunidade-bloco {
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.comunidade-tag {
+  display: inline-block;
+  color: var(--cor-primaria);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+}
+
+.comunidade-bloco h2 {
+  font-size: 1.4rem;
+  color: var(--cor-texto);
+  margin-bottom: 0.75rem;
+}
+
+.comunidade-bloco p {
+  color: var(--cor-texto-suave);
+  font-size: 0.98rem;
+}
