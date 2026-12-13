@@ -1,3 +1,6 @@
+## 🔗 Back-end
+O repositório da API em Java/Spring Boot pode ser acessado [aqui](https://github.com/AnaPaulabbs/nova-rota-tech-back).
+
 # 🚀 Nova Rota Tech
 
 > **Sua próxima fase começa agora.**  
